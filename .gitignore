@@ -1,0 +1,24 @@
+# 인증 정보 (절대 커밋 금지)
+.streamlit/secrets.toml
+config/credentials.json
+
+# 런타임 상태
+state/*.json
+state/daemon.pid
+
+# 리포트 (로컬 전용)
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+*.swp
